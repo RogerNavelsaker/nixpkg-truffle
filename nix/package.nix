@@ -2,19 +2,19 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "truffle";
-  version = "0.1.0-d8bbc4dd";
+  version = "0.1.0-964e8f30";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "truffle";
-    rev = "d8bbc4dddb255f0b3636025c16c14dbfd40b030c";
-    hash = "sha256-eFdiLtezsFBtzkzI0dMayCy8ME53nwkn2ETr0H7m5tc=";
+    rev = "964e8f3029875f75ee0b228a6d59dd9897a28da8";
+    hash = "sha256-yxu9Uo+2KEPVgZY4hlcEpNMSRidvwEs2hfirgeTd6k8=";
   };
 
   cargoLock = {
     lockFile = ../Cargo.lock;
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-kzYau2Y21LX2NAgb5oBKaPcPdyec9Zj6Htb6OpUW050=";
+      "rhizome-0.1.0" = "sha256-wQHFdILVUoFQxdPEGmbENCddlq0CMZJ1tJAcMNv+zpQ=";
     };
   };
 
