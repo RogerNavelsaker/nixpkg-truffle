@@ -2,13 +2,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "truffle";
-  version = "0.1.0-74875ad5";
+  version = "0.1.0-cfa1fed";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "truffle";
-    rev = "74875ad5ecb5072610734e0383166903e38c027c";
-    hash = "sha256-Vwl8IcttDaCiS9g7e3aJZiieiNRRlsfamZDNRbkJa/4=";
+    rev = "cfa1fed2bfb5c3c7f74398d2ae2c3dad02d30d89";
+    hash = "sha256-Wf2JwA2rUrBL2lcIF5uNNtxWugooIFy3J/GkrLWJRyA=";
   };
 
   cargoLock = {
