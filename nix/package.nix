@@ -7,8 +7,8 @@ rustPlatform.buildRustPackage rec {
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "truffle";
-    rev = "cfa1fed2bfb5c3c7f74398d2ae2c3dad02d30d89";
-    hash = "sha256-Wf2JwA2rUrBL2lcIF5uNNtxWugooIFy3J/GkrLWJRyA=";
+    rev = "d102f908dcdcdc014060ab88e93befa9cf21b12d";
+    hash = "sha256-Lzfe+KII+PyOuBvPE2S4v/P0fCfZHmJEe968CephEsQ=";
   };
 
   cargoLock = {
